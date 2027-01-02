@@ -4257,6 +4257,35 @@
    ],
    "dates": [],
    "first_seen": "2027-01-01"
+  },
+  "25e59814866b1fe4": {
+   "id": "25e59814866b1fe4",
+   "title": "KASDER’den Çocuklar İçin Hikaye Kitabı: Tendo Benim Kas Arkadaşım",
+   "url": "https://ab-ilan.com/kasderden-cocuklar-icin-hikaye-kitabi-tendo-benim-kas-arkadasim/",
+   "source": "AB İlan",
+   "category": "AB",
+   "audience": "STK",
+   "score": 6,
+   "tags": [
+    "sivil toplum"
+   ],
+   "dates": [],
+   "first_seen": "2027-01-02"
+  },
+  "2521ed700f623fe7": {
+   "id": "2521ed700f623fe7",
+   "title": "Yeşim Bulut Emmedik",
+   "url": "https://nexteradanismanlik.com/hakkimizda/#yesim",
+   "source": "Nextera Hibe Rehberi",
+   "category": "Rehber",
+   "audience": "Kurumsal",
+   "score": 6,
+   "tags": [
+    "başvuru",
+    "hibe"
+   ],
+   "dates": [],
+   "first_seen": "2027-01-02"
   }
  }
 }
